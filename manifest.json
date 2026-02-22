@@ -1,0 +1,14 @@
+{
+  "name": "أعمدة البيت",
+  "short_name": "أعمدة البيت",
+  "description": "جميع أخشابك تحت سقف واحد",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FAF7F2",
+  "theme_color": "#4A2C17",
+  "orientation": "portrait-primary",
+  "icons": [
+    { "src": "https://via.placeholder.com/192x192/4A2C17/C9A96E?text=أ", "sizes": "192x192", "type": "image/png" },
+    { "src": "https://via.placeholder.com/512x512/4A2C17/C9A96E?text=أ", "sizes": "512x512", "type": "image/png" }
+  ]
+}
